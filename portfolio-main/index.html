@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- here i am creating a nav bar -->
+
+<div id="header">
+    <div class="container">
+        <nav>
+            <img src="assets/youalreadyundermygenjutsu.jpg" class="logo">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#">About Me</a></li>
+                <li><a href="#">Projects</a></li>
+                <li><a href="#">Certificates</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+
+<!-- this will be my home page -->
+
+        <div class="header-text">
+            <h1>{Hello},<br>I am <span>Abhay</span> </h1>
+            <p>Enthusiastic Fresher</p>
+        </div>
+    </div>
+</div>
+
+<!-- this is my about seciton -->
+
+<div id="about">
+    <div class="container">
+        <div class="row">
+            <div class="about-col-1"><img src="assets/about.png" alt=""></div>
+            <div class="about-col-2">
+                <h1 class="sub-title">About Me</h1>
+                <p>I am a B.Tech Graduate, I am a fresher with full of passion and energy, ready to work in real world and use all my knowlegdge.</p>
+            
+            <!-- there are my three main tab -->
+            
+                <div class="tab-titles">
+                    <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                    <p class="tab-links" onclick="opentab('education')">Education</p>
+                    <p class="tab-links" onclick="opentab('experience')">Experience</p>
+                    <p class="tab-links" onclick="opentab('hobbies')">Hobbies</p>
+            </div>
+
+            <!-- details about tab -->
+
+                <!-- skill tab -->
+
+            <div class="tab-contents active-tab" id="skills">
+                <ul>
+                    <li><span>Languages</span><br>Python, JavaScript, C/C++, SQL</li>
+                    <li><span>Frameworks</span><br>Flask, Django, FastAPI</li>
+                    <li><span>Libraries</span><br>Requests, Pandas, Matplotlib,NumPy</li>
+                    <li><span>Web Technology</span><br>HTML, CSS</li>
+                    <li><span>Technical Knowledge</span><br>Linux, SDLC, QA, Github, Cyber Security(Beginner)</li>
+                    
+                </ul>
+            </div>
+
+                <!-- education tab -->
+            
+                <div class="tab-contents" id="education">
+                    <ul>
+                        <li><span>B.Tech (2021-2025)- 6.75 CGPA</span><br>Computer Science & Engg.</li>
+                        <li><span>12th (2020-2021)- 75.6%</span><br>PCM</li>
+                        <li><span>10th (2018-2019)- 76.6%</span><br>M.P. Board</li>
+                    </ul>
+                </div>
+
+                <!-- experience tab -->
+
+                <div class="tab-contents" id="experience">
+                    <ul>
+                    <li><span>TTEC</span><br>from SEP 2026 - Present<br>Mentor SME</li>
+                    <li><span>TTEC</span><br>from APR 2026 - SEP 2026<br>Customer Support Representative</li>
+                    <li><span>Amdox</span><br>from APR 2026 - JUN 2026<br>Data Science & Analytics Intern</li>
+                    <li><span>MyDailyWork</span><br>from FEB 2026 - MAR 2026<br>Python Intern</li>    
+                    <li><span>Youtuber</span><br>from JUL 2023 - Present<br>Blaze Gunner Gaming</li>
+                    <li><span>Coding Ninjas & TechGigs</span><br>from JUL 2022 - DEC 2022<br>Ninja Enterprenuer/Campus Ambassador</li>
+                    <li><span>Ikshana Core Member</span><br>from SEP 2021 - JAN 2025<br>teach, workshops</li>
+                    </ul>
+                </div>
+
+                <!-- hobby tab -->
+                
+                <div class="tab-contents" id="hobbies">
+                    <ul>
+                    <li><span>Playing Chess</span><br>1200+ elo on chess.com</li>
+                    <li><span>Solving Rubik's Cube</span><br>Max Time: 3 Min & Min Time:19 Sec</li>
+                    <li><span>Reading Manga</span><br>Read More Than 300 Mangas</li>
+                    <li><span>Watching Anime</span><br>Watched 200+ Anime Till Now</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+<!---------------- my projects ------------------->
+
+<div id="projects">
+    <div class="container">
+        <h1 class="sub-title">My Projects</h1>
+        <div class="projects-list">
+
+
+            <div >
+                <h2>Portfolio Website</h2>
+                <p>My ongoing project is this website, I used html,css,java
+                   script to built this.
+                </p>
+                <a href="#">github-link</a>
+            </div>
+
+            <div>
+                <h2>Weather Forecast Using OpenWeatherMap API</h2>
+                <p> Weather Forecast was my python internship project @MyDailyWork in which I had to create a pyhton 
+                    program that uses openweathermap api to get the weather data of any city and show details like humidity, temperature, etc.,
+                </p>
+                <a href="https://github.com/vabhayv/MYDAILYWORK/blob/main/TASKS/Task4/weather_forecast.py">github-link</a>
+            </div>
+
+            <div>
+                <h2>Indian Hangman Game</h2>
+                <p>Python based CLI game with indian feel.. it's same as hangman game but with indian version.
+                </p>
+                <a href="https://github.com/vabhayv/INDIAN_Hangman_Game/blob/main/main.py">github-link</a>
+            </div>
+
+            <div>
+                <h2>Online Car Rental Management System</h2>
+                <p>Car Rental Project was our college project in which we created a website for car rental management system, in which we can 
+                    add cars, delete cars, update cars, etc., we used html, css, js for frontend and php and mysql for backend
+                </p>
+                <a href="#">github-link</a>
+            </div>
+
+            
+
+
+        </div>
+
+    </div>
+</div>
+
+<!-------------my certificate -------- ---> 
+<div id="certificates">
+    <div class="container">
+
+        <h1 class="sub-title">My Certificates</h1>
+
+        <div class="certificates-list">
+
+            
+            <div class="certificate">
+                <img src="assets/certificates/blockchain_builder_iit_d.jpg" alt="">
+            </div>
+
+            <div class="certificate">
+                    <img src="assets/certificates/cloud_computing_ec_council.jpg" alt="">
+            </div>
+
+            <div class="certificate">
+                    <img src="assets/certificates/python_beginner_hackerrank.jpg" alt="">
+            </div>
+
+            <div class="certificate">
+                <img src="assets/certificates/ehe_ec_coucil.jpg" alt="">
+            </div>
+
+            <div class="certificate">
+                    <img src="assets/certificates/introduction_to_cyber_security_cisco.jpg" alt="">
+            </div>
+
+            <div class="certificate">
+                    <img src="assets/certificates/os_hackerx.jpg" alt="">
+            </div>
+
+            <div class="certificate">
+                    <img src="assets/certificates/os_hackerx.jpg" alt="">
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- -----java script ---- -->
+
+<script src="script.js"></script>
+
+
+<!------------------footer------------------->
+</body>
+</html>
+
+
